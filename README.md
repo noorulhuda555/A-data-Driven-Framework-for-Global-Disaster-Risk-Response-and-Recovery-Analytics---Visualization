@@ -44,6 +44,15 @@ Explores the relationship between wealth and governance in disaster recovery spe
 <img width="1919" height="1079" alt="Screenshot 2026-04-20 050705" src="https://github.com/user-attachments/assets/e00eb2b1-fca3-49e7-a67d-13443a35a285" />
 
 ---
+### data sources:
+
+https://databank.worldbank.org/source/world-development-indicators
+
+https://ourworldindata.org/grapher/deaths-from-natural-disasters?tab=table&overlay=download-data
+
+https://ourworldindata.org/grapher/direct-economic-loss-attributed-to-disasters
+
+--- 
 
 ## Results
 **Resilience Divide**: Developed nations show 3–5 times higher CRI scores than developing countries
